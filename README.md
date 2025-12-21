@@ -1,6 +1,6 @@
 # login
 
-1.I have created a Login Page which is a Root Folder and it has two folder "FrontEnd" and "BackEnd".
+1.I have created a Login Page which is Repository and it has two folder "FrontEnd" and "BackEnd".
 
 2.Inside the "FrontEnd" Folder it has 3 HTML files.
 
